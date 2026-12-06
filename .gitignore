@@ -1,0 +1,7 @@
+build/
+build-win32/
+*.dll
+*.obj
+*.pdb
+*.ilk
+*.lib
